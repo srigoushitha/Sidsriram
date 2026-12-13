@@ -1,0 +1,38 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE discography SYSTEM "discography.dtd">
+
+<discography artist="Sid Sriram">
+
+    <release year="2016"
+             language="Tamil"
+             film="Achcham Yenbadhu Madamaiyada">
+        <track>Thalli Pogathey</track>
+    </release>
+
+    <release year="2019"
+             language="Tamil"
+             film="Enai Noki Paayum Thota">
+        <track>Maruvaarthai</track>
+    </release>
+
+    <release year="2021"
+             language="Tamil"
+             film="Bachelor">
+        <track>Adiye</track>
+    </release>
+
+    <release year="2021"
+             language="Telugu"
+             film="Pushpa: The Rise">
+        <track>Srivalli</track>
+    </release>
+
+    <release year="2022"
+             language="Tamil"
+             film="Pattampoochi">
+        <track>Kannukkulle</track>
+    </release>
+
+</discography>

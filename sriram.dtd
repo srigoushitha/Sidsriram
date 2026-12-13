@@ -1,0 +1,13 @@
+
+<!ELEMENT discography (release+)>
+<!ATTLIST discography artist CDATA #REQUIRED>
+
+<!ELEMENT release (track+)>
+
+<!ATTLIST release
+    year CDATA #REQUIRED
+    language CDATA #REQUIRED
+    film CDATA #REQUIRED
+>
+
+<!ELEMENT track (#PCDATA)>
